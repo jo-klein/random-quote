@@ -1,4 +1,4 @@
-# TDD — random-quote   (status: DRAFT)
+# TDD — random-quote   (status: APPROVED by jo-klein, 2026-12-11)
 
 Built from the approved [PRD](PRD.md) (revision 1). Level: prototype.
 
