@@ -1,0 +1,16 @@
+{
+  "name": "random-quote",
+  "private": true,
+  "type": "module",
+  "description": "A one-page site that shows a random quote, with a button for another.",
+  "scripts": {
+    "start": "http-server site -c-1 -p 8080",
+    "build": "echo \"No build step: site/ is published as it is.\"",
+    "test": "vitest run tests/unit"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "http-server": "14.1.1",
+    "vitest": "5.1.2"
+  }
+}
