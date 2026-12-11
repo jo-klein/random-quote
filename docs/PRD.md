@@ -1,6 +1,6 @@
-# PRD — random-quote   (status: DRAFT, revision 1)
+# PRD — random-quote   (status: APPROVED by jo-klein, 2026-12-11, revision 1)
 
-Source: PRD input [#2](https://github.com/jo-klein/random-quote/issues/2), answered 2026-12-11. Mockups: [Design canvas](https://claude.ai/artifact/RRRsJbQZfyeUDkVpSfL1YN) (desktop and 375 px phone, clickable); screenshots in [`mockups/`](mockups/README.md) once approved.
+Source: PRD input [#2](https://github.com/jo-klein/random-quote/issues/2), answered 2026-12-11. Mockups: [Design canvas](https://claude.ai/artifact/RRRsJbQZfyeUDkVpSfL1YN) (desktop and 375 px phone, clickable); screenshots in [`mockups/`](mockups/README.md).
 
 ## 1. What & why
 A one-page website that shows a random well-known quote with its author, and an "Another quote" button for a different one. It's for the owner and anyone they send the link to; it isn't a trial run for someone else.
