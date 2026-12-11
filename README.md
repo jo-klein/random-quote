@@ -24,7 +24,7 @@ npm start
 
 Then open http://localhost:8080. This is also how to try a PR before it merges, since GitHub Pages has no preview of each PR.
 
-To run the tests: `npm test` for the unit tests, and `npx playwright install chromium` once, then `npx playwright test` for the browser tests.
+To run the tests: `npm test` runs the unit tests. For the browser tests, run `npx playwright install chromium` once, then `npx playwright test`.
 
 ## Files
 
