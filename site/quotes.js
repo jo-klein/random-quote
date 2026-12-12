@@ -114,10 +114,10 @@ export const quotes = [
     source: 'https://en.wikiquote.org/wiki/John_Dalberg-Acton,_1st_Baron_Acton',
   },
   {
-    text: 'Speak softly and carry a big stick; you will go far.',
-    author: 'Theodore Roosevelt',
-    died: 1919,
-    source: 'https://en.wikiquote.org/wiki/Theodore_Roosevelt',
+    text: 'All that we see or seem is but a dream within a dream.',
+    author: 'Edgar Allan Poe',
+    died: 1849,
+    source: 'https://en.wikiquote.org/wiki/Edgar_Allan_Poe',
   },
   {
     text: 'Well done is better than well said.',
