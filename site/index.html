@@ -4,27 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Random quote</title>
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      padding: 0 16px;
-      box-sizing: border-box;
-      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-      background: #faf8f4;
-      color: #2b2722;
-      text-align: center;
-    }
-    h1 { font-family: Georgia, serif; font-style: italic; font-weight: 400; margin: 0 0 8px; }
-    p { margin: 0; color: #6b645b; }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./main.js"></script>
 </head>
 <body>
   <main>
-    <h1>Random quote</h1>
-    <p>A random quote, with a button for another, is coming soon.</p>
+    <figure>
+      <blockquote><p id="quote-text" data-testid="quote-text"></p></blockquote>
+      <figcaption id="quote-author" data-testid="quote-author"></figcaption>
+    </figure>
   </main>
 </body>
 </html>
