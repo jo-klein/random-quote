@@ -1,0 +1,73 @@
+/* The look from the PRD mockups: a plain light page, the quote large in an
+   italic serif, the author below it in a sans-serif. */
+:root {
+  --bg: #edf1f5;
+  --ink: #172033;
+  --muted: #4a5568;
+  --serif: "Newsreader", Georgia, serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 32px 20px;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+}
+
+main {
+  width: 100%;
+  max-width: 640px;
+}
+
+figure {
+  margin: 0;
+}
+
+blockquote {
+  margin: 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.75rem, 1.2rem + 2.5vw, 2.75rem);
+  line-height: 1.3;
+  overflow-wrap: break-word;
+}
+
+blockquote p {
+  margin: 0;
+}
+
+blockquote p::before {
+  content: "\201C";
+}
+
+blockquote p::after {
+  content: "\201D";
+}
+
+figcaption {
+  margin-top: 20px;
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+figcaption::before {
+  content: "\2014\00a0";
+}

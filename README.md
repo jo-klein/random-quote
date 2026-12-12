@@ -34,6 +34,7 @@ To run the tests: `npm test` runs the unit tests. For the browser tests, run `np
 | docs/PRD.md | What it does and for whom (written from the PRD input), with any mockups in docs/mockups/ | collaborator, Claude |
 | docs/TDD.md | How it's built and tested (written after the PRD is approved) | collaborator, Claude |
 | site/ | The site itself, published to GitHub Pages exactly as it is | anyone |
+| site/quotes.js | The 20 quotes, each with its author, year of death and the Wikiquote page it was checked on. Edit it to change a quote; the tests check it | owner |
 | tests/ | The unit tests (`tests/unit`, Vitest) and the browser tests (`tests/browser`, Playwright) | collaborator, Claude |
 | .github/workflows/ | CI (`ci.yml`) and the Pages deploy (`deploy.yml`) | collaborator, Claude |
 | CLAUDE.md | Rules every Claude session follows in this repo | Claude |
